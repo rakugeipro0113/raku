@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>楽娯芸能 - 若い才能のためのクリエイティブプロダクション</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    :root {
+      --main-green: #9be35a;
+      --main-white: #ffffff;
+      --text-dark: #222222;
+      --bg-light: #f5f7f8;
+      --accent-gray: #dddddd;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text-dark);
+      background-color: var(--bg-light);
+      line-height: 1.7;
+    }
+
+    header {
+  background: linear-gradient(135deg, #7acb3a, #5fa82a);
+  color: var(--main-white);
+  padding: 1.5rem 1rem;
+  position: relative;
+}
+
+/* 背景に薄い黒のオーバーレイを追加 */
+header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.15);
+  z-index: 0;
+}
+
+header .logo,
+header .subtitle,
+header nav {
+  position: relative;
+  z-index: 1;
+}
+
+/* タイトル文字に影を追加して読みやすくする */
+header .logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  letter-spacing: 0.15em;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+}
+
+header .subtitle {
+  margin-top: 0.3rem;
+  font-size: 0.95rem;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.4);
+}
+
+    nav {
+      margin-top: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    nav a {
+      color: var(--main-white);
+      text-decoration: none;
+      font-size: 0.9rem;
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      border-radius: 999px;
+      padding: 0.3rem 0.8rem;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    nav a:hover {
+      background: var(--main-white);
+      color: var(--main-green);
+    }
+
+    main {
+      max-width: 960px;
+      margin: 1.5rem auto 3rem;
+      padding: 0 1rem;
+    }
+
+    section {
+      background: var(--main-white);
+      border-radius: 0.75rem;
+      padding: 1.5rem 1.5rem 1.8rem;
+      margin-bottom: 1.2rem;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+      border: 1px solid var(--accent-gray);
+    }
+
+    section h2 {
+      font-size: 1.3rem;
+      margin-bottom: 0.7rem;
+      border-left: 4px solid var(--main-green);
+      padding-left: 0.6rem;
+    }
+
+    section h3 {
+      font-size: 1.05rem;
+      margin-top: 1rem;
+      margin-bottom: 0.3rem;
+    }
+
+    p {
+      margin-bottom: 0.5rem;
+      font-size: 0.95rem;
+    }
+
+    ul {
+      margin-left: 1.2rem;
+      margin-bottom: 0.5rem;
+      font-size: 0.95rem;
+    }
+
+    li {
+      margin-bottom: 0.2rem;
+    }
+
+    .highlight-box {
+      border-left: 4px solid var(--main-green);
+      background: #f7fff1;
+      padding: 0.8rem 0.9rem;
+      margin-bottom: 0.7rem;
+      border-radius: 0.4rem;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.75rem;
+      color: #777;
+      padding: 1.5rem 1rem;
+    }
+
+    @media (min-width: 768px) {
+      header {
+        padding: 1.8rem 2rem;
+      }
+      main {
+        padding: 0 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="logo">楽娯芸能</div>
+  <div class="subtitle">18歳前後の若い才能が自由に挑戦できるクリエイティブ系芸能プロダクション</div>
+  <nav>
+    <a href="#about">楽娯芸能とは</a>
+    <a href="#activities">活動内容</a>
+    <a href="#support">支援と収益還元</a>
+    <a href="#recruit">メンバー募集</a>
+    <a href="#rules">利用規約・活動ルール</a>
+    <a href="#privacy">プライバシーポリシー</a>
+    <a href="#company">運営情報</a>
+  </nav>
+</header>
+
+<main>
+  <!-- 楽娯芸能とは -->
+  <section id="about">
+    <h2>楽娯芸能とは</h2>
+    <div class="highlight-box">
+      楽娯芸能は、18歳前後の若いクリエイターが「好き」を軸に活動できるオンライン型のクリエイティブ系芸能プロダクションです。
+      YouTube、デザイン、プログラミングなど、ジャンルを超えた創作活動を支援し、メンバー同士の協力によって新しい作品を生み出すことを目指します。
+    </div>
+
+    <h3>理念</h3>
+    <ul>
+      <li>好きなことを大切にし、その「興味」を育てる</li>
+      <li>若い世代の「挑戦」を後押しする</li>
+      <li>ジャンルを越えて「創作」を楽しめる場をつくる</li>
+      <li>安心して活動できる「居場所」として機能する</li>
+    </ul>
+
+    <h3>特徴</h3>
+    <ul>
+      <li>主な対象は18歳前後の学生・若手クリエイター</li>
+      <li>各自の住んでいる場所（自宅）を拠点としたオンライン活動</li>
+      <li>YouTube・デザイン・プログラミングなど幅広い分野を受け入れ</li>
+      <li>分野を超えたメンバー同士のコラボレーションを推奨</li>
+    </ul>
+  </section>
+
+  <!-- 活動内容 -->
+  <section id="activities">
+    <h2>活動内容</h2>
+
+    <h3>YouTube活動</h3>
+    <ul>
+      <li>動画編集のサポート（丸投げも可）</li>
+      <li>著作権に配慮した素材の利用・助言</li>
+      <li>必要に応じた一時的な投資</li>
+      <li>機材提供は、予算状況に応じて今後導入予定</li>
+    </ul>
+    <p>基本的な企画・発信はメンバー主体で行い、当プロダクションはそれをサポートする立ち位置です。</p>
+
+    <h3>デザイン活動</h3>
+    <ul>
+      <li>登竜門など、学生向けコンテストへの挑戦を重点的に支援</li>
+      <li>作品制作・応募に関するアドバイスや編集サポート</li>
+      <li>受賞後の作品発信・展開についても相談可能</li>
+    </ul>
+
+    <h3>プログラミング活動</h3>
+    <ul>
+      <li>個人制作・チーム制作の両方を支援</li>
+      <li>イベントやハッカソン等への遠征・参加も視野に入れた活動</li>
+      <li>オンラインでの企画会議・コードレビュー・発表の場の提供</li>
+    </ul>
+
+    <h3>音楽活動について</h3>
+    <p>現時点では音楽活動への支援は行っていませんが、今後プロダクションが拡大した際には導入を検討します。</p>
+  </section>
+
+  <!-- 支援と収益還元 -->
+  <section id="support">
+    <h2>支援内容と収益還元ルール</h2>
+
+    <h3>基本方針</h3>
+    <p>
+      楽娯芸能が支援した活動（編集・素材提供・遠征、その他費用負担など）については、活動から得られた収益の一部を当プロダクションへ還元していただきます。
+      原則の還元率は30％ですが、支援の度合いや活動内容に応じて柔軟に割合を調整します。
+    </p>
+
+    <h3>YouTube活動</h3>
+    <ul>
+      <li>原則：収益の30％を楽娯芸能に還元</li>
+      <li>対象：編集支援・素材提供・企画協力・一時的投資など、当プロダクションが関わった動画</li>
+      <li>自主制作・個人で完結した動画は還元対象外</li>
+      <li>支援が軽微な場合は、10〜20％などへの引き下げもあり得ます</li>
+    </ul>
+
+    <h3>プログラミング活動</h3>
+    <ul>
+      <li>原則：収益の30％を楽娯芸能に還元</li>
+      <li>対象：遠征費・イベント参加費・その他投資を当プロダクションが支援した案件</li>
+      <li>完全な自主活動で得た収益は還元対象外</li>
+      <li>部分的な支援の場合は20％程度への調整も可能</li>
+    </ul>
+
+    <h3>デザイン活動（コンテスト）</h3>
+    <ul>
+      <li>原則：受賞賞金の20％を楽娯芸能に還元</li>
+      <li>対象：登竜門などのコンテストにおいて、当プロダクションのサポートを受けた作品</li>
+      <li>支援が限定的な場合は10％への引き下げも検討</li>
+    </ul>
+
+    <p>具体的な還元率や条件は、メンバーごと・案件ごとに個別契約書で定める場合があります。</p>
+  </section>
+
+  <!-- メンバー募集 -->
+  <section id="recruit">
+    <h2>メンバー募集</h2>
+
+    <h3>募集対象</h3>
+    <ul>
+      <li>18歳前後の学生・若手クリエイター</li>
+      <li>YouTube・デザイン・プログラミング等に興味がある方</li>
+      <li>各自の自宅を拠点にオンラインで活動できる方</li>
+      <li>他メンバーと協力しながら作品を作りたい方</li>
+    </ul>
+
+    <h3>応募方法</h3>
+    <p>応募フォーム（今後設置予定）またはメールにて以下の情報をご提出いただきます。</p>
+    <ul>
+      <li>お名前・年齢・居住地域</li>
+      <li>連絡先メールアドレス</li>
+      <li>SNSアカウント・YouTubeチャンネル等（任意）</li>
+      <li>作品やポートフォリオ（任意）</li>
+      <li>志望動機・やりたいこと</li>
+      <li>未成年の場合は保護者同意</li>
+    </ul>
+
+    <h3>面接方法</h3>
+    <ul>
+      <li>面接はすべてオンラインで実施</li>
+      <li>試験官2名（うち1名は書記を兼ねる）による面接</li>
+      <li>作品の有無よりも、活動意欲・コミュニケーション・将来性を重視</li>
+    </ul>
+  </section>
+
+  <!-- 利用規約・活動ルール -->
+  <section id="rules">
+    <h2>利用規約・活動ルール</h2>
+    <p>楽娯芸能に所属・応募する全ての方は、以下の利用規約・活動ルールに同意いただく必要があります。</p>
+
+    <h3>基本ルール</h3>
+    <ul>
+      <li>当プロダクションの理念と方針を理解し、誠実に活動すること</li>
+      <li>著作権・肖像権などの知的財産権を尊重し、権利侵害を行わないこと</li>
+      <li>法令や公序良俗に反する表現・行為を行わないこと</li>
+      <li>差別的・攻撃的・誹謗中傷にあたる発言・コンテンツの制作を行わないこと</li>
+      <li>当プロダクション名を用いる際は、事前に運営の承認を得ること</li>
+    </ul>
+
+    <h3>トラブル・責任範囲</h3>
+    <ul>
+      <li>活動に伴うトラブルについて、当プロダクションは重大な過失がない限り責任を負いません</li>
+      <li>本規約違反があった場合、注意・指導・活動制限・契約解除などを行う場合があります</li>
+      <li>本規約の内容は、必要に応じて変更されることがあります</li>
+    </ul>
+  </section>
+
+  <!-- プライバシーポリシー -->
+  <section id="privacy">
+    <h2>プライバシーポリシー</h2>
+    <p>楽娯芸能は、メンバーおよび応募者の個人情報の保護を重要な責務と考え、適切な管理に努めます。</p>
+
+    <h3>取得する情報</h3>
+    <ul>
+      <li>氏名、年齢、連絡先</li>
+      <li>SNSアカウント、ポートフォリオ、応募内容</li>
+      <li>その他、選考・活動に必要な範囲の情報</li>
+    </ul>
+
+    <h3>利用目的</h3>
+    <ul>
+      <li>メンバー選考および合否連絡</li>
+      <li>活動に関する連絡・調整</li>
+      <li>契約の締結・履行・管理</li>
+      <li>サービス向上・運営改善のための分析</li>
+    </ul>
+
+    <h3>第三者提供・安全管理</h3>
+    <ul>
+      <li>法令に基づく場合を除き、本人の同意なく第三者に提供しません</li>
+      <li>不正アクセス・漏えい等を防止するため、合理的な安全管理措置を実施します</li>
+    </ul>
+
+    <h3>開示・訂正等の請求</h3>
+    <p>ご自身の個人情報の開示・訂正・利用停止等を希望される場合は、本人確認のうえ、法令に従って対応します。</p>
+  </section>
+
+  <!-- 運営情報 -->
+  <section id="company">
+    <h2>運営情報</h2>
+    <ul>
+      <li>名称：楽娯芸能</li>
+      <li>事業内容：若手クリエイターの育成・マネジメント</li>
+      <li>活動拠点：オンライン（各メンバーの居住地）</li>
+      <li>設立：202X年（予定）</li>
+      <li>代表：田窪</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  &copy; 楽娯芸能 All Rights Reserved.
+</footer>
+</body>
+</html>

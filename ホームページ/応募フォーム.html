@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>楽娯芸能 応募フォーム</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: #f5f7fb;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 700px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+p.description {
+    text-align: center;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+label {
+    display: block;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+input, textarea, select {
+    width: 100%;
+    margin-top: 8px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.checkbox {
+    margin-top: 15px;
+}
+
+button {
+    margin-top: 30px;
+    width: 100%;
+    padding: 14px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    background: #3b82f6;
+    color: #fff;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2563eb;
+}
+
+.note {
+    font-size: 14px;
+    color: #666;
+    margin-top: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>楽娯芸能 応募フォーム</h1>
+    <p class="description">
+        楽娯芸能では，若いクリエイターが安心して挑戦できる環境を提供しています．<br>
+        以下の内容をご入力ください．
+    </p>
+
+    <form>
+
+        <label>名前（本名）</label>
+        <input type="text" required>
+
+        <label>年齢</label>
+        <input type="number" required>
+
+        <label>居住地域（都道府県）</label>
+        <input type="text" required>
+        
+        <label>居住地域（市区町村、番地）</label>
+        <input type="text" required>
+
+        <label>メールアドレス</label>
+        <input type="email" required>
+
+        <label>SNSリンク（任意）</label>
+        <input type="url" placeholder="https://">
+
+        <label>作品URL（任意）</label>
+        <input type="url" placeholder="YouTube・GitHub・ポートフォリオ等">
+
+        <label>学歴</label>
+        <input type="text" placeholder="例：〇〇高等専門学校 情報工学科">
+
+        <label>資格（任意）</label>
+        <input type="text" placeholder="例：基本情報技術者試験">
+
+        <label>志望動機</label>
+        <textarea required></textarea>
+
+        <div class="checkbox">
+            <label>
+                <input type="checkbox" required>
+                私は利用規約およびプライバシーポリシーに同意します
+            </label>
+        </div>
+
+        <div class="checkbox">
+            <label>
+                <input type="checkbox">
+                未成年のため，保護者の同意を得ています
+            </label>
+        </div>
+
+        <p class="note">
+            ※未成年の方は，後日保護者同意書の提出をお願いする場合があります．
+        </p>
+
+        <button type="submit">応募する</button>
+
+    </form>
+</div>
+
+</body>
+</html>
